@@ -1,0 +1,109 @@
+body{
+    background: #261fb5;
+background: linear-gradient(90deg, rgba(38, 31, 181, 1) 0%, rgba(47, 47, 204, 1) 35%, rgba(0, 212, 255, 1) 100%);
+}
+#login{
+    width: 23%;
+    background-color: rgba(255, 255, 255, 0.904) ;
+    height: 59%;
+    border-radius: 15px;
+    position: relative;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%,-50%);
+}
+#login h3{
+    font-family: 'Poppins', sans-serif;
+    font-weight: bold;
+    font-size: large;
+    position: absolute;
+    top: 10%;
+    left: 23%;
+    
+
+}
+#login-text{
+    color: rgb(36, 120, 230) !important;
+}
+#YourAcconut-text{
+    color: rgba(77, 76, 76, 0.932);
+}
+input[type='text']{
+    background-color: transparent;
+    position: absolute;
+    top: 30%;
+    left: 10%;
+    width: 80%;
+    padding: 0.5rem;
+    border: none;
+    border-bottom: 1px solid rgb(25, 179, 206) !important;
+}
+input[type='email']{
+    background-color: transparent;
+    position: absolute;
+    top: 45%;
+    left: 10%;
+    width: 80%;
+    padding: 0.5rem;
+    border: none;
+    border-bottom: 1px solid rgb(25, 179, 206) !important;
+}
+input[type='password']{
+    background-color: transparent;
+    position: absolute;
+    top: 60%;
+    left: 10%;
+    width: 80%;
+    padding: 0.5rem;
+    border: none;
+    border-bottom: 1px solid rgb(25, 179, 206) !important;
+}
+#login input:focus{
+    outline: none;
+    border-bottom: 1px solid rgb(25, 179, 206) !important;
+    transform: scale(0.99);
+    background-color: rgb(226, 224, 224);
+    transition: 0.3s all ease;
+}
+#login button{
+    position: absolute;
+    top: 75%;
+    left: 50%;
+    transform: translateX(-50%);
+    width: 80%;
+    padding: 0.6rem;
+    border: none;
+    background: #9b55d9;
+    background: linear-gradient(90deg, rgba(155, 85, 217, 1) 0%, rgba(158, 83, 219, 1) 31%, rgba(70, 190, 212, 1) 100%);
+    font-family: sans-serif;
+    font-weight: bold;
+    border-radius: 7px;
+    transition: 0.3s all ease
+    
+}
+#login button:hover{
+    transform: translateX(-50%) scale(0.98);
+    cursor: pointer;
+   
+}
+#Forget-password-text{
+    position: absolute;
+    top: 82%;
+    left: 50%;
+    transform: translateX(-50%);
+    font-size: 0.8rem;
+    font-family: sans-serif;
+    color: rgb(82, 79, 79);
+
+}
+#Create-Acconut-text{
+    position: absolute;
+    top: 92%;
+    left: 50%;
+    font-size: 0.9rem;
+    transform: translateX(-50%);
+    text-decoration: none;
+    color: rgb(22, 158, 199);
+    font-weight: 550;
+}
+
